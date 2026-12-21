@@ -240,7 +240,7 @@ namespace Dotmim.Sync.Tests.UnitTests
         {
             var o1 = SyncTypeConverter.TryConvertTo<decimal>(input);
             Assert.IsType<decimal>(o1);
-            Assert.Equal((decimal)12.177, o1);
+            Assert.Equal(12.177m, o1);
         }
 
         [Theory]
@@ -251,12 +251,12 @@ namespace Dotmim.Sync.Tests.UnitTests
 
             var o1 = SyncTypeConverter.TryConvertTo<decimal>(input, cultureInfo);
             Assert.IsType<decimal>(o1);
-            Assert.Equal((decimal)12.177, o1);
+            Assert.Equal(12.177m, o1);
 
             SyncGlobalization.DataSourceNumberDecimalSeparator = ",";
             var o2 = SyncTypeConverter.TryConvertTo<decimal>(input);
             Assert.IsType<decimal>(o2);
-            Assert.Equal((decimal)12.177, o2);
+            Assert.Equal(12.177m, o2);
             SyncGlobalization.DataSourceNumberDecimalSeparator = CultureInfo.InvariantCulture.NumberFormat.NumberDecimalSeparator;
         }
 
