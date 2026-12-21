@@ -46,7 +46,10 @@ namespace Dotmim.Sync.Tests.UnitTests
                 Assert.Equal(ConnectionState.Closed, args.Connection.State);
                 Assert.NotNull(args.Schema);
                 Assert.Equal(snapshotDirectory, args.SnapshotDirectory);
-                Assert.NotEqual(0, args.Timestamp);
+                // Under change tracking the timestamp is CHANGE_TRACKING_CURRENT_VERSION(), which is 0
+                // until a change is committed after change tracking is enabled.
+                if (!this.UsesChangeTracking)
+                    Assert.NotEqual(0, args.Timestamp);
 
                 onSnapshotCreating = true;
             });
