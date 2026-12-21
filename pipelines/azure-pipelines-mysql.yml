@@ -3,89 +3,89 @@ jobs:
     parameters:
       displayName: "PostgreSQL Tcp .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.PostgresTcp"
+      filter: "Dotmim.Sync.Tests.PostgresTcpTests."
       docker: "postgres"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "PostgreSQL Conflicts .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.PostgresConflictTests"
+      filter: "Dotmim.Sync.Tests.PostgresConflictTests."
       docker: "postgres"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "PostgreSQL TCP Filter Tests .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.PostgresTcpFilterTests"
+      filter: "Dotmim.Sync.Tests.PostgresTcpFilterTests."
       docker: "postgres"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MySQL Tcp .net core 3.1"
       dotnetfx: "netcoreapp3.1"
-      filter: "Dotmim.Sync.Tests.MySqlTcp"
+      filter: "Dotmim.Sync.Tests.MySqlTcpTests."
       docker: "mysql"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MySQL Tcp .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MySqlTcp"
+      filter: "Dotmim.Sync.Tests.MySqlTcpTests."
       docker: "mysql"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MySQL Conflicts .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MySqlConflictTests"
+      filter: "Dotmim.Sync.Tests.MySqlConflictTests."
       docker: "mysql"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MySQL TCP Filter Tests .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MySqlTcpFilterTests"
+      filter: "Dotmim.Sync.Tests.MySqlTcpFilterTests."
       docker: "mysql"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MariaDB Tcp .net core 3.1"
       dotnetfx: "netcoreapp3.1"
-      filter: "Dotmim.Sync.Tests.MariaDBTcp"
+      filter: "Dotmim.Sync.Tests.MariaDBTcpTests."
       docker: "mariadb"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MariaDB Tcp .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MariaDBTcp"
+      filter: "Dotmim.Sync.Tests.MariaDBTcpTests."
       docker: "mariadb"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MariaDB Fiter Tests .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MariaDBTcpFilterTests"
+      filter: "Dotmim.Sync.Tests.MariaDBTcpFilterTests."
       docker: "mariadb"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MariaDB Http Tests .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MariaDBHttpTests"
+      filter: "Dotmim.Sync.Tests.MariaDBHttpTests."
       docker: "mariadb"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "MySQL Http .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.MySqlHttp"
+      filter: "Dotmim.Sync.Tests.MySqlHttpTests."
       docker: "mysql"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "Postgres Http .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.PostgresHttp"
+      filter: "Dotmim.Sync.Tests.PostgresHttpTests."
       docker: "postgres"
