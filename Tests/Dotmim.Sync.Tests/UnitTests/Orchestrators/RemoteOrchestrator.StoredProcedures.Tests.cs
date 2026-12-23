@@ -34,6 +34,7 @@ namespace Dotmim.Sync.Tests.UnitTests
             var remoteOrchestrator = new RemoteOrchestrator(serverProvider, options);
 
             var scopeInfo = await remoteOrchestrator.GetScopeInfoAsync(scopeName, setup);
+            await this.EnableTableTrackingIfNeededAsync(remoteOrchestrator, scopeInfo, "Product", "SalesLT");
 
             await remoteOrchestrator.CreateStoredProcedureAsync(scopeInfo, "Product", "SalesLT", DbStoredProcedureType.SelectChanges, false);
 
@@ -65,6 +66,7 @@ namespace Dotmim.Sync.Tests.UnitTests
             var remoteOrchestrator = new RemoteOrchestrator(serverProvider, options);
 
             var scopeInfo = await remoteOrchestrator.GetScopeInfoAsync(scopeName, setup);
+            await this.EnableTableTrackingIfNeededAsync(remoteOrchestrator, scopeInfo, "Product", "SalesLT");
 
             var storedProcedureSelectChanges = $"SalesLT.{setup.StoredProceduresPrefix}Product{setup.StoredProceduresSuffix}_changes";
 
@@ -98,6 +100,7 @@ namespace Dotmim.Sync.Tests.UnitTests
             var remoteOrchestrator = new RemoteOrchestrator(serverProvider, options);
 
             var scopeInfo = await remoteOrchestrator.GetScopeInfoAsync(scopeName, setup);
+            await this.EnableTableTrackingIfNeededAsync(remoteOrchestrator, scopeInfo, "Product", "SalesLT");
 
             var storedProcedureSelectChanges = $"SalesLT.{setup.StoredProceduresPrefix}Product{setup.StoredProceduresSuffix}_changes";
 
@@ -130,6 +133,7 @@ namespace Dotmim.Sync.Tests.UnitTests
             var remoteOrchestrator = new RemoteOrchestrator(serverProvider, options);
 
             var scopeInfo = await remoteOrchestrator.GetScopeInfoAsync(scopeName, setup);
+            await this.EnableTableTrackingIfNeededAsync(remoteOrchestrator, scopeInfo, "Product", "SalesLT");
 
             await remoteOrchestrator.CreateStoredProcedureAsync(scopeInfo, "Product", "SalesLT", DbStoredProcedureType.SelectChanges, false);
 
@@ -154,6 +158,7 @@ namespace Dotmim.Sync.Tests.UnitTests
             var remoteOrchestrator = new RemoteOrchestrator(serverProvider, options);
 
             var scopeInfo = await remoteOrchestrator.GetScopeInfoAsync(scopeName, setup);
+            await this.EnableTableTrackingIfNeededAsync(remoteOrchestrator, scopeInfo, "Product", "SalesLT");
 
             await remoteOrchestrator.CreateStoredProceduresAsync(scopeInfo, "Product", "SalesLT");
 

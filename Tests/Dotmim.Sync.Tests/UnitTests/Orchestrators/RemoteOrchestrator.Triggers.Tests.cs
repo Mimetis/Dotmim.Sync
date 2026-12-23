@@ -23,6 +23,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Provision_ShouldCreate_Triggers()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
             var scopeName = "scope";
             var setup = new SyncSetup("SalesLT.Product")
             {
@@ -65,6 +69,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Trigger_ShouldCreate()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
             var scopeName = "scope";
             var setup = new SyncSetup("SalesLT.Product")
             {
@@ -118,6 +126,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Trigger_ShouldOverwrite()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
 
             var scopeName = "scope";
 
@@ -148,6 +160,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Trigger_ShouldNotOverwrite()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
             var scopeName = "scope";
 
             var options = new SyncOptions();
@@ -179,6 +195,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Trigger_Exists()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
             var scopeName = "scope";
 
             var options = new SyncOptions();
@@ -203,6 +223,10 @@ namespace Dotmim.Sync.Tests.UnitTests
         [Fact]
         public async Task RemoteOrchestrator_Triggers_ShouldCreate()
         {
+            // Change tracking providers track changes without triggers.
+            if (this.UsesChangeTracking)
+                return;
+
             var scopeName = "scope";
 
             var options = new SyncOptions();

@@ -3,84 +3,98 @@ jobs:
     parameters:
       displayName: "Unit tests"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.UnitTests"
+      filter: "Dotmim.Sync.Tests.UnitTests."
       docker: "none"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Interceptors tests"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerUnit"
+      filter: "Dotmim.Sync.Tests.SqlServerUnitTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Local Orchestrators tests"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerUnitLocalOrchestratorTests"
+      filter: "Dotmim.Sync.Tests.SqlServerUnitLocalOrchestratorTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Change Tracking Local Orchestrators tests"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingUnitLocalOrchestratorTests"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingUnitLocalOrchestratorTests."
+      docker: "sqlserver"
+
+  - template: azure-pipelines-template.yml
+    parameters:
+      displayName: "SQL Server Remote Orchestrators tests"
+      dotnetfx: "net8.0"
+      filter: "Dotmim.Sync.Tests.SqlServerUnitRemoteOrchestratorTests."
+      docker: "sqlserver"
+
+  - template: azure-pipelines-template.yml
+    parameters:
+      displayName: "SQL Server Change Tracking Remote Orchestrators tests"
+      dotnetfx: "net8.0"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingUnitRemoteOrchestratorTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Tcp .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerTcp"
+      filter: "Dotmim.Sync.Tests.SqlServerTcpTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Change Tracking Tcp .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingTcpTests"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingTcpTests."
       docker: "sqlserver"
       
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Tcp Filters .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerTcpFilterTests"
+      filter: "Dotmim.Sync.Tests.SqlServerTcpFilterTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Change Tracking Tcp Filters .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingTcpFilterTests"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingTcpFilterTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Http .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerHttp"
+      filter: "Dotmim.Sync.Tests.SqlServerHttpTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Change Tracking Http .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingHttp"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingHttpFilterTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Conflicts .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerConflictTests"
+      filter: "Dotmim.Sync.Tests.SqlServerConflictTests."
       docker: "sqlserver"
 
   - template: azure-pipelines-template.yml
     parameters:
       displayName: "SQL Server Change Tracking Conflicts .net 8.0"
       dotnetfx: "net8.0"
-      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingConflictTests"
+      filter: "Dotmim.Sync.Tests.SqlServerChangeTrackingConflictTests."
       docker: "sqlserver"
 
   - job: testbasics

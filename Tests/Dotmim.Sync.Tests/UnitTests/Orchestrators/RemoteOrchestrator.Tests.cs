@@ -17,6 +17,15 @@ namespace Dotmim.Sync.Tests.UnitTests
     public abstract partial class RemoteOrchestratorTests : DatabaseTest, IClassFixture<DatabaseServerFixture>, IDisposable
     {
         private CoreProvider serverProvider;
+
+        private bool UsesChangeTracking => this.serverProvider is SqlSyncChangeTrackingProvider;
+
+        // Change tracking procedures read CHANGETABLE, which fails until change tracking is enabled on the table.
+        private async Task EnableTableTrackingIfNeededAsync(RemoteOrchestrator remoteOrchestrator, ScopeInfo scopeInfo, string tableName, string schemaName)
+        {
+            if (this.UsesChangeTracking)
+                await remoteOrchestrator.CreateTrackingTableAsync(scopeInfo, tableName, schemaName);
+        }
         private CoreProvider clientProvider;
         private IEnumerable<CoreProvider> clientsProvider;
         private SyncSetup setup;
